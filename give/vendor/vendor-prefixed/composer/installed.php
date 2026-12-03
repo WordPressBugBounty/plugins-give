@@ -2,9 +2,9 @@
   'root' => 
   array (
     'name' => 'impress-org/give',
-    'pretty_version' => 'dev-12dbb72bf23212897588fc226ab63ab5e9838d00',
-    'version' => 'dev-12dbb72bf23212897588fc226ab63ab5e9838d00',
-    'reference' => '12dbb72bf23212897588fc226ab63ab5e9838d00',
+    'pretty_version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
+    'version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
+    'reference' => '260e9b5494ae50713ebf26ae2eaa1f40398814e7',
     'type' => 'wordpress-plugin',
     'install_path' => __DIR__ . '/../',
     'aliases' => 

@@ -2,35 +2,35 @@
 # This file is distributed under the GPLv3 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: Give - Donation Plugin 4.20.0\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/givewp\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-25T15:56:00+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-02T20:15:06+00:00\n"
+"Project-Id-Version: Give - Donation Plugin 4.20.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/givewp\n"
 "X-Domain: give\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: give.php
+#: give.php:4
 msgid "Give - Donation Plugin"
 msgstr ""
 
 #. Plugin URI of the plugin
-#: give.php
+#: give.php:5
 msgid "https://givewp.com"
 msgstr ""
 
 #. Description of the plugin
-#: give.php
+#: give.php:6
 msgid "The most robust, flexible, and intuitive way to accept donations on WordPress."
 msgstr ""
 
 #. Author of the plugin
-#: give.php
+#: give.php:7
 #: includes/admin/upgrades/class-give-updates.php:233
 #: src/ThirdPartySupport/Elementor/ServiceProvider.php:63
 #: build/assets/dist/js/admin-onboarding-wizard.js:1
@@ -39,7 +39,7 @@ msgid "GiveWP"
 msgstr ""
 
 #. Author URI of the plugin
-#: give.php
+#: give.php:8
 msgid "https://givewp.com/"
 msgstr ""
 
@@ -534,10 +534,10 @@ msgstr ""
 
 #: includes/admin/admin-actions.php:1061
 #: includes/admin/tools/import/class-give-import-core-settings.php:485
-#: includes/misc-functions.php:1517
-#: includes/misc-functions.php:1523
-#: includes/misc-functions.php:1531
+#: includes/misc-functions.php:1533
 #: includes/misc-functions.php:1539
+#: includes/misc-functions.php:1547
+#: includes/misc-functions.php:1555
 msgid "Please upload or provide a valid JSON file."
 msgstr ""
 
@@ -760,7 +760,6 @@ msgstr ""
 msgid "File"
 msgstr ""
 
-#. translators: %s: Type of file, File or Image
 #: includes/admin/class-admin-settings.php:898
 #: includes/admin/give-metabox-functions.php:1062
 #: src/Views/Form/Templates/Sequoia/optionConfig.php:122
@@ -774,7 +773,6 @@ msgid "Select Some Options"
 msgstr ""
 
 #. translators: %s Title
-#. translators: %s: Documentation title
 #: includes/admin/class-admin-settings.php:1084
 #: includes/admin/give-metabox-functions.php:1159
 #, php-format
@@ -888,8 +886,6 @@ msgstr ""
 msgid "No forms found."
 msgstr ""
 
-#. translators: %s: Donation form ID
-#. translators: %s: Campaign ID
 #. translators: %s: Form ID
 #: includes/admin/class-give-html-elements.php:208
 #: includes/admin/class-give-html-elements.php:303
@@ -2004,7 +2000,7 @@ msgid "Please confirm your email for %s"
 msgstr ""
 
 #: includes/admin/emails/class-email-access-email.php:47
-#: includes/misc-functions.php:1581
+#: includes/misc-functions.php:1597
 msgid "Confirm Email"
 msgstr ""
 
@@ -16110,31 +16106,31 @@ msgid "%1$s is <strong>deprecated</strong> since GiveWP version %2$s with no alt
 msgstr ""
 
 #. translators: %s: Email address
-#: includes/misc-functions.php:1575
+#: includes/misc-functions.php:1591
 #, php-format
 msgid "For security reasons, please confirm your email address (%s) to view your complete donation history."
 msgstr ""
 
-#: includes/misc-functions.php:1583
+#: includes/misc-functions.php:1599
 msgid "Email Sent!"
 msgstr ""
 
 #. translators: 1: Function name, 2: Error message
-#: includes/misc-functions.php:1624
+#: includes/misc-functions.php:1640
 #, php-format
 msgid "%1$s was called <strong>incorrectly</strong>. %2$s"
 msgstr ""
 
-#: includes/misc-functions.php:2297
-#: includes/misc-functions.php:2337
+#: includes/misc-functions.php:2313
+#: includes/misc-functions.php:2353
 msgid "View the receipt in your browser &raquo;"
 msgstr ""
 
-#: includes/misc-functions.php:2415
+#: includes/misc-functions.php:2431
 msgid "You are trying to access invalid donation receipt. Please try again."
 msgstr ""
 
-#: includes/misc-functions.php:2438
+#: includes/misc-functions.php:2454
 msgid "You must be logged in to view this donation receipt."
 msgstr ""
 
@@ -18618,7 +18614,7 @@ msgstr ""
 msgid "Select"
 msgstr ""
 
-#: src/DonorDashboards/Pipeline/Stages/UpdateDonorAvatar.php:50
+#: src/DonorDashboards/Pipeline/Stages/UpdateDonorAvatar.php:53
 msgid "Avatar update permission denied."
 msgstr ""
 
@@ -18713,15 +18709,15 @@ msgstr ""
 msgid "An error occurred while retrieving your donation records. Contact the site administrator for assistance."
 msgstr ""
 
-#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:45
+#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:47
 msgid "No files were included in request for upload."
 msgstr ""
 
-#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:59
+#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:61
 msgid "Permission denied."
 msgstr ""
 
-#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:117
+#: src/DonorDashboards/Tabs/EditProfileTab/AvatarRoute.php:122
 msgid "No file with an upload URL was found"
 msgstr ""
 
