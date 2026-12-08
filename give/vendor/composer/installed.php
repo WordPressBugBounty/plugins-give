@@ -1,9 +1,9 @@
 <?php return array(
     'root' => array(
         'name' => 'impress-org/give',
-        'pretty_version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
-        'version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
-        'reference' => '260e9b5494ae50713ebf26ae2eaa1f40398814e7',
+        'pretty_version' => '4.20.0.2',
+        'version' => '4.20.0.2',
+        'reference' => 'd4e7b9d380f744d092c9fd68d8d65a6287bd4d1b',
         'type' => 'wordpress-plugin',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -20,9 +20,9 @@
             'dev_requirement' => false,
         ),
         'impress-org/give' => array(
-            'pretty_version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
-            'version' => 'dev-260e9b5494ae50713ebf26ae2eaa1f40398814e7',
-            'reference' => '260e9b5494ae50713ebf26ae2eaa1f40398814e7',
+            'pretty_version' => '4.20.0.2',
+            'version' => '4.20.0.2',
+            'reference' => 'd4e7b9d380f744d092c9fd68d8d65a6287bd4d1b',
             'type' => 'wordpress-plugin',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),

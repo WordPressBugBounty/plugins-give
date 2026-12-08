@@ -260,6 +260,7 @@ return array(
     'Give\\Container\\Exceptions\\BindingResolutionException' => $baseDir . '/src/Container/Exceptions/BindingResolutionException.php',
     'Give\\Controller\\Form' => $baseDir . '/src/Controller/Form.php',
     'Give\\Controller\\PayPalWebhooks' => $baseDir . '/src/Controller/PayPalWebhooks.php',
+    'Give\\DonationForms\\Actions\\AddEmbedHomeUrlInlineScript' => $baseDir . '/src/DonationForms/Actions/AddEmbedHomeUrlInlineScript.php',
     'Give\\DonationForms\\Actions\\AddHoneyPotFieldToDonationForms' => $baseDir . '/src/DonationForms/Actions/AddHoneyPotFieldToDonationForms.php',
     'Give\\DonationForms\\Actions\\AuthenticateFormRequestWithToken' => $baseDir . '/src/DonationForms/Actions/AuthenticateFormRequestWithToken.php',
     'Give\\DonationForms\\Actions\\ConvertConsentBlockToFieldsApi' => $baseDir . '/src/DonationForms/Actions/ConvertConsentBlockToFieldsApi.php',

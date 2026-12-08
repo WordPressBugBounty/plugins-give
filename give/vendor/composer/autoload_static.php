@@ -322,6 +322,7 @@ class ComposerStaticInitb05f8f4c388c3e284362931221253eed
         'Give\\Container\\Exceptions\\BindingResolutionException' => __DIR__ . '/../..' . '/src/Container/Exceptions/BindingResolutionException.php',
         'Give\\Controller\\Form' => __DIR__ . '/../..' . '/src/Controller/Form.php',
         'Give\\Controller\\PayPalWebhooks' => __DIR__ . '/../..' . '/src/Controller/PayPalWebhooks.php',
+        'Give\\DonationForms\\Actions\\AddEmbedHomeUrlInlineScript' => __DIR__ . '/../..' . '/src/DonationForms/Actions/AddEmbedHomeUrlInlineScript.php',
         'Give\\DonationForms\\Actions\\AddHoneyPotFieldToDonationForms' => __DIR__ . '/../..' . '/src/DonationForms/Actions/AddHoneyPotFieldToDonationForms.php',
         'Give\\DonationForms\\Actions\\AuthenticateFormRequestWithToken' => __DIR__ . '/../..' . '/src/DonationForms/Actions/AuthenticateFormRequestWithToken.php',
         'Give\\DonationForms\\Actions\\ConvertConsentBlockToFieldsApi' => __DIR__ . '/../..' . '/src/DonationForms/Actions/ConvertConsentBlockToFieldsApi.php',
