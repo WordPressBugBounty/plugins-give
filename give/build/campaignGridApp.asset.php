@@ -1,1 +1,10 @@
-<?php return array('dependencies' => array('moment', 'react', 'react-dom', 'wp-api-fetch', 'wp-core-data', 'wp-data', 'wp-date', 'wp-element', 'wp-html-entities', 'wp-i18n'), 'version' => '160671600d95f6d80f88');
+<?php return array(
+	'dependencies' => array(
+		'react-jsx-runtime',
+		'wp-api-fetch',
+		'wp-core-data',
+		'wp-element',
+		'wp-i18n'
+	),
+	'version' => 'b9d65a83ad356ff5c96a'
+);

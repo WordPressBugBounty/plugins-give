@@ -1,1 +1,16 @@
-<?php return array('dependencies' => array('react', 'react-dom', 'wp-api-fetch', 'wp-block-editor', 'wp-components', 'wp-core-data', 'wp-data', 'wp-i18n', 'wp-server-side-render', 'wp-url'), 'version' => 'e462129ff863e9af5928');
+<?php return array(
+	'dependencies' => array(
+		'react',
+		'react-dom',
+		'react-jsx-runtime',
+		'wp-api-fetch',
+		'wp-block-editor',
+		'wp-components',
+		'wp-core-data',
+		'wp-data',
+		'wp-i18n',
+		'wp-server-side-render',
+		'wp-url'
+	),
+	'version' => '4341763dec027a2c3166'
+);

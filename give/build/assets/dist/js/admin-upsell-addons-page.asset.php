@@ -1,1 +1,10 @@
-<?php return array('dependencies' => array('lodash', 'react', 'react-dom', 'wp-i18n'), 'version' => '0647ea382ebfc1c1fe23');
+<?php return array(
+	'dependencies' => array(
+		'lodash',
+		'react',
+		'react-dom',
+		'react-jsx-runtime',
+		'wp-i18n'
+	),
+	'version' => '2a6f2671f1c8d231baaa'
+);
