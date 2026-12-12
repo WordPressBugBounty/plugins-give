@@ -8,8 +8,8 @@ msgstr ""
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"POT-Creation-Date: 2026-12-10T22:46:06+00:00\n"
-"Project-Id-Version: Give - Donation Plugin 4.21.0\n"
+"POT-Creation-Date: 2026-12-11T22:02:39+00:00\n"
+"Project-Id-Version: Give - Donation Plugin 4.21.0.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/givewp\n"
 "X-Domain: give\n"
 "X-Generator: WP-CLI 3.0.1\n"
@@ -535,7 +535,7 @@ msgid "All subscriptions uploaded successfully!"
 msgstr ""
 
 #: includes/admin/admin-actions.php:1061
-#: includes/admin/tools/import/class-give-import-core-settings.php:485
+#: includes/admin/tools/import/class-give-import-core-settings.php:490
 #: includes/misc-functions.php:1533
 #: includes/misc-functions.php:1539
 #: includes/misc-functions.php:1547
@@ -1288,7 +1288,7 @@ msgstr ""
 #: includes/admin/tools/data/class-give-tools-recount-single-donor-stats.php:161
 #: includes/admin/tools/data/class-give-tools-reset-stats.php:378
 #: includes/admin/tools/export/class-batch-export.php:160
-#: includes/admin/tools/export/class-core-settings-export.php:96
+#: includes/admin/tools/export/class-core-settings-export.php:97
 #: includes/admin/tools/export/class-export.php:193
 #: includes/admin/tools/export/export-actions.php:35
 #: includes/admin/tools/export/export-actions.php:59
@@ -3841,7 +3841,7 @@ msgstr ""
 #: includes/admin/payments/class-payments-table.php:702
 #: includes/admin/tools/class-settings-import.php:48
 #: includes/admin/tools/class-settings-import.php:98
-#: includes/admin/tools/import/class-give-import-core-settings.php:309
+#: includes/admin/tools/import/class-give-import-core-settings.php:314
 #: includes/admin/tools/import/class-give-import-donations.php:816
 #: includes/admin/tools/import/class-give-import-subscriptions.php:702
 msgid "Import"
@@ -6340,7 +6340,7 @@ msgid "Successfully reset data for campaigns, campaign pages, donation forms, su
 msgstr ""
 
 #: includes/admin/tools/export/class-batch-export.php:159
-#: includes/admin/tools/export/class-core-settings-export.php:95
+#: includes/admin/tools/export/class-core-settings-export.php:96
 #: includes/admin/tools/export/class-export.php:193
 msgid "You do not have permission to export data."
 msgstr ""
@@ -6656,91 +6656,91 @@ msgstr ""
 msgid "Dec"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:228
+#: includes/admin/tools/import/class-give-import-core-settings.php:229
 msgid "Settings Import Complete!"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:233
+#: includes/admin/tools/import/class-give-import-core-settings.php:234
 msgid "Undo Importing"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:238
+#: includes/admin/tools/import/class-give-import-core-settings.php:243
 msgid "Successfully Reverted Settings Import"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:240
+#: includes/admin/tools/import/class-give-import-core-settings.php:245
 msgid "Failed to Import"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:243
+#: includes/admin/tools/import/class-give-import-core-settings.php:248
 msgid "Import Again"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:258
+#: includes/admin/tools/import/class-give-import-core-settings.php:263
 msgid "View Settings"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:277
+#: includes/admin/tools/import/class-give-import-core-settings.php:282
 #: includes/admin/tools/import/class-give-import-donations.php:411
 #: includes/admin/tools/import/class-give-import-subscriptions.php:362
 msgid "Importing"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:278
+#: includes/admin/tools/import/class-give-import-core-settings.php:283
 msgid "Your settings are now being imported..."
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:306
+#: includes/admin/tools/import/class-give-import-core-settings.php:311
 msgid "Upload JSON file"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:312
+#: includes/admin/tools/import/class-give-import-core-settings.php:317
 #: includes/admin/tools/import/class-give-import-donations.php:819
 #: includes/admin/tools/import/class-give-import-subscriptions.php:705
 msgid "Done!"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:366
+#: includes/admin/tools/import/class-give-import-core-settings.php:371
 msgid "Import Core Settings from a JSON file"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:367
+#: includes/admin/tools/import/class-give-import-core-settings.php:372
 msgid "This tool allows you to import GiveWP settings from another GiveWP installation. Settings imported contain data from GiveWP core as well as any of our Premium Add-ons."
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:373
+#: includes/admin/tools/import/class-give-import-core-settings.php:378
 msgid "Choose a JSON file:"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:380
+#: includes/admin/tools/import/class-give-import-core-settings.php:385
 msgid "The file type must be JSON."
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:389
+#: includes/admin/tools/import/class-give-import-core-settings.php:394
 msgid "Merge Type:"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:390
+#: includes/admin/tools/import/class-give-import-core-settings.php:395
 msgid "Select \"Merge\" to retain existing settings, or \"Replace\" to overwrite with the settings from the JSON file"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:394
+#: includes/admin/tools/import/class-give-import-core-settings.php:399
 #: build/campaignListTable.js:1
 msgid "Merge"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:395
+#: includes/admin/tools/import/class-give-import-core-settings.php:400
 msgid "Replace"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:411
+#: includes/admin/tools/import/class-give-import-core-settings.php:416
 #: includes/admin/tools/import/class-give-import-donations.php:208
 #: includes/admin/tools/import/class-give-import-subscriptions.php:186
 #: includes/admin/tools/views/html-admin-page-data.php:106
 msgid "Submit"
 msgstr ""
 
-#: includes/admin/tools/import/class-give-import-core-settings.php:437
+#: includes/admin/tools/import/class-give-import-core-settings.php:442
 msgid "Please upload a valid JSON settings file."
 msgstr ""
 
@@ -14706,14 +14706,14 @@ msgstr ""
 #: includes/forms/template.php:1137
 #: includes/forms/template.php:1144
 #: includes/gateways/stripe/includes/give-stripe-scripts.php:52
-#: src/Helpers/Gateways/Stripe.php:109
+#: src/Helpers/Gateways/Stripe.php:116
 #: src/PaymentGateways/PayPalCommerce/ScriptLoader.php:256
 msgid "Card Number"
 msgstr ""
 
 #: includes/forms/template.php:1139
 #: includes/gateways/stripe/includes/payment-methods/class-give-stripe-sepa.php:99
-#: src/Helpers/Gateways/Stripe.php:113
+#: src/Helpers/Gateways/Stripe.php:120
 #: src/PaymentGateways/Gateways/Stripe/Traits/SEPAMandateForm.php:47
 msgid "The (typically) 16 digits on the front of your credit card."
 msgstr ""
@@ -14721,35 +14721,35 @@ msgstr ""
 #: includes/forms/template.php:1150
 #: includes/forms/template.php:1156
 #: includes/gateways/stripe/includes/give-stripe-scripts.php:53
-#: src/Helpers/Gateways/Stripe.php:132
+#: src/Helpers/Gateways/Stripe.php:139
 #: src/PaymentGateways/PayPalCommerce/ScriptLoader.php:257
 msgid "CVC"
 msgstr ""
 
 #: includes/forms/template.php:1152
-#: src/Helpers/Gateways/Stripe.php:136
+#: src/Helpers/Gateways/Stripe.php:143
 msgid "The 3 digit (back) or 4 digit (front) value on your card."
 msgstr ""
 
 #: includes/forms/template.php:1162
 #: includes/forms/template.php:1168
-#: src/Helpers/Gateways/Stripe.php:152
-#: src/Helpers/Gateways/Stripe.php:166
+#: src/Helpers/Gateways/Stripe.php:159
+#: src/Helpers/Gateways/Stripe.php:173
 msgid "Cardholder Name"
 msgstr ""
 
 #: includes/forms/template.php:1164
-#: src/Helpers/Gateways/Stripe.php:156
+#: src/Helpers/Gateways/Stripe.php:163
 msgid "The name of the credit card account holder."
 msgstr ""
 
 #: includes/forms/template.php:1183
-#: src/Helpers/Gateways/Stripe.php:180
+#: src/Helpers/Gateways/Stripe.php:187
 msgid "Expiration"
 msgstr ""
 
 #: includes/forms/template.php:1185
-#: src/Helpers/Gateways/Stripe.php:184
+#: src/Helpers/Gateways/Stripe.php:191
 msgid "The date your credit card expires, typically on the front of the card."
 msgstr ""
 
@@ -15267,9 +15267,9 @@ msgstr ""
 #: includes/gateways/stripe/includes/class-give-stripe-gateway.php:389
 #: includes/gateways/stripe/includes/class-give-stripe-gateway.php:468
 #: includes/gateways/stripe/includes/class-give-stripe-logger.php:77
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:591
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:676
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:841
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:596
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:681
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:846
 msgid "Stripe Error"
 msgstr ""
 
@@ -15613,7 +15613,7 @@ msgstr ""
 #: includes/gateways/stripe/includes/class-give-stripe-gateway.php:282
 #: includes/gateways/stripe/includes/class-give-stripe-gateway.php:322
 #: includes/gateways/stripe/includes/class-give-stripe-gateway.php:388
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:683
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:688
 msgid "An error occurred while processing the donation. Please try again."
 msgstr ""
 
@@ -15833,66 +15833,66 @@ msgstr ""
 msgid "An occurred while fetching the list of payment methods of the customer. Please try again."
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:514
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:519
 msgid "-- N/A --"
 msgstr ""
 
 #. translators: %s Exception Error Message
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:594
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:599
 #, php-format
 msgid "Unable to set application information to Stripe. Details: %s"
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:599
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:604
 msgid "Unable to set application information to Stripe. Please try again."
 msgstr ""
 
 #. translators: %s Exception Message Body
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:679
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:684
 #, php-format
 msgid "Unable to set Stripe API Key. Details: %s"
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:988
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:993
 msgid "Stripe Customer Creation Failed"
 msgstr ""
 
 #. translators: %s Donation Data
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:991
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:996
 #, php-format
 msgid "Customer creation failed while processing the donation. Details: %s"
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:995
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1056
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1000
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1061
 msgid "The Stripe Gateway returned an error while processing the donation."
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1053
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1058
 msgid "Stripe requires additional action"
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1054
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1059
 msgid "Stripe returned a Payment Intent in the requires_action state without a redirect URL."
 msgstr ""
 
 #. translators: %1$s: Site name
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1223
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1228
 #, php-format
 msgid "By providing your IBAN and confirming this payment, you are authorizing %1$s and Stripe, our payment service provider, to send instructions to your bank to debit your account and your bank to debit your account in accordance with those instructions. You are entitled to a refund from your bank under the terms and conditions of your agreement with your bank. A refund must be claimed within 8 weeks starting from the date on which your account was debited."
 msgstr ""
 
 #. translators: 1: URL of the Direct Debit Request service agreement, 2: Site name
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1231
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1236
 #, php-format
 msgid "By providing your bank account details and confirming this payment, you agree to this Direct Debit Request and the <a href=\"%1$s\" target=\"_blank\">Direct Debit Request service agreement</a>, and authorize Stripe Payments Australia Pty Ltd ACN 160 180 343 Direct Debit User ID number 507156 (“Stripe”) to debit your account through the Bulk Electronic Clearing System (BECS) on behalf of %2$s (the “Merchant”) for any amounts separately communicated to you by the Merchant. You certify that you are either an account holder or an authorized signatory on the account listed above."
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1579
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1584
 msgid "Give - Stripe Error"
 msgstr ""
 
-#: includes/gateways/stripe/includes/give-stripe-helpers.php:1582
+#: includes/gateways/stripe/includes/give-stripe-helpers.php:1587
 msgid "Unable to retrieve account details. Please contact support for assistance. Details:"
 msgstr ""
 
@@ -19605,16 +19605,16 @@ msgstr ""
 msgid "Here's what you're about to donate:"
 msgstr ""
 
-#: src/Helpers/Gateways/Stripe.php:49
-#: src/Helpers/Gateways/Stripe.php:55
+#: src/Helpers/Gateways/Stripe.php:56
+#: src/Helpers/Gateways/Stripe.php:62
 msgid "Donation accepted with Stripe account"
 msgstr ""
 
-#: src/Helpers/Gateways/Stripe.php:51
+#: src/Helpers/Gateways/Stripe.php:58
 msgid "using Stripe Connect."
 msgstr ""
 
-#: src/Helpers/Gateways/Stripe.php:57
+#: src/Helpers/Gateways/Stripe.php:64
 msgid "using Manual API Keys."
 msgstr ""
 
@@ -20336,6 +20336,10 @@ msgstr ""
 
 #: src/PaymentGateways/Gateways/Stripe/CreditCardGateway.php:40
 msgid "Credit Card fields are disabled. Please connect and configure your Stripe account to accept donations."
+msgstr ""
+
+#: src/PaymentGateways/Gateways/Stripe/Migrations/DeleteSettingsImportBackup.php:32
+msgid "Delete the settings import backup"
 msgstr ""
 
 #: src/PaymentGateways/Gateways/Stripe/Migrations/RemovePaymentIntentSecretMeta.php:28
@@ -22087,12 +22091,28 @@ msgstr ""
 msgid "Invalid Stripe account id."
 msgstr ""
 
-#: src/PaymentGateways/Stripe/Repositories/Settings.php:120
+#: src/PaymentGateways/Stripe/Repositories/Settings.php:129
 msgid "Stripe account already exist with same name."
 msgstr ""
 
-#: src/PaymentGateways/Stripe/Repositories/Settings.php:127
+#: src/PaymentGateways/Stripe/Repositories/Settings.php:136
 msgid "Stripe account already connected"
+msgstr ""
+
+#: src/PaymentGateways/Stripe/SecretKeys/UnreadableSecretKeys.php:111
+msgid "Go to the Stripe settings"
+msgstr ""
+
+#. translators: %s: Site name.
+#: src/PaymentGateways/Stripe/SecretKeys/UnreadableSecretKeys.php:127
+#, php-format
+msgid "[%s] GiveWP cannot read your Stripe connection"
+msgstr ""
+
+#. translators: %s: Comma-separated list of Stripe account names.
+#: src/PaymentGateways/Stripe/SecretKeys/UnreadableSecretKeys.php:171
+#, php-format
+msgid "GiveWP cannot read the saved connection of these Stripe accounts: %s. This happens when the security keys and salts in wp-config.php change, for example after copying the database from another site, or when the GIVE_ENCRYPTION_KEY setting in wp-config.php is changed or removed. Stripe is turned off on the donation forms that use them until you connect Stripe again, or enter the API keys again for accounts added with API keys."
 msgstr ""
 
 #: src/PaymentGateways/Stripe/Traits/HasStripeStatementDescriptorText.php:29
